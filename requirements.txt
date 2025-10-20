@@ -1,0 +1,7 @@
+Flask==2.3.3
+flask-cors==4.0.0
+opencv-python==4.8.1.78
+requests
+numpy==1.23.5
+setuptools==65.5.0
+wheel
