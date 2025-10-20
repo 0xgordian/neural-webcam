@@ -1,4 +1,4 @@
-# Python Neural Webcam Hand Gesture Application
+# Python Webcam Hand Gesture Application
 
 A full-stack web application that uses computer vision and machine learning to classify hand gestures in real-time through your webcam. The app features an interactive gesture learning game where users practice making different hand gestures with immediate feedback.
 
